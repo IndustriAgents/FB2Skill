@@ -1,4 +1,6 @@
-# fb2skill
+# FB2Skill
+
+[Quick start](#quick-start) · [Testing](#testing) · [Contributing](CONTRIBUTING.md)
 
 [![License: MIT](https://img.shields.io/github/license/IndustriAgents/FB2Skill)](LICENSE)
 [![Ontologies](https://img.shields.io/badge/ontologies-MAESTRO%20%7C%20CaSkMan-4c6ef5)](#)
@@ -81,3 +83,7 @@ report a vulnerability privately.
 ## License
 
 Released under the [MIT License](LICENSE).
+
+## Community resources
+
+[Project standards](https://github.com/IndustriAgents/.github/blob/main/PROJECT_STANDARDS.md) · [Get help](https://github.com/IndustriAgents/.github/blob/main/SUPPORT.md) · [Research and roadmap](https://github.com/IndustriAgents/.github/blob/main/ROADMAP.md)
